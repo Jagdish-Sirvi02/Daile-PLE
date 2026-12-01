@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0092-reverse-linked-list-ii) |
+| [0142-linked-list-cycle-ii](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0876-middle-of-the-linked-list) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0061-rotate-list) |
+| [0142-linked-list-cycle-ii](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0876-middle-of-the-linked-list) |
 ## Math
@@ -40,4 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0234-palindrome-linked-list) |
+## Hash Table
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0142-linked-list-cycle-ii) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
