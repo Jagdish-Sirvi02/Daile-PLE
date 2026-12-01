@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0061-rotate-list) |
 | [0092-reverse-linked-list-ii](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0092-reverse-linked-list-ii) |
+| [0206-reverse-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0234-palindrome-linked-list) |
 ## Two Pointers
 |  |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0002-add-two-numbers) |
+| [0206-reverse-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
