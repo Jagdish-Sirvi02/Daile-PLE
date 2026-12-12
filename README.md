@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0162-find-peak-element) |
+| [0643-maximum-average-subarray-i](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0643-maximum-average-subarray-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -135,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0207-course-schedule) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
