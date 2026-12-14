@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0162-find-peak-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0209-minimum-size-subarray-sum) |
 | [0485-max-consecutive-ones](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0643-maximum-average-subarray-i) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0162-find-peak-element) |
+| [0209-minimum-size-subarray-sum](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0209-minimum-size-subarray-sum) |
 ## Linked List
 |  |
 | ------- |
@@ -144,10 +146,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0643-maximum-average-subarray-i) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/0209-minimum-size-subarray-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Jagdish-Sirvi02/Daile-PLE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
